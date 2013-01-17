@@ -1,1 +1,3 @@
-Welcome to the digitalscratch wiki!
+Welcome to the Digital-Scratch wiki!
+
+* Build Digital-Scratch on Ubuntu
