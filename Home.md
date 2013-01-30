@@ -10,4 +10,4 @@ Help
 --------------
 ### Ubuntu
 * [[Build Digital-Scratch on Ubuntu|Build-DigitalScratch-on-Ubuntu]]
-* [[Install Digital-Scratch on Ubuntu|Install-DigitalScratch-on-Ubuntu]]
+* [[Install and run Digital-Scratch on Ubuntu|Install-and-run-DigitalScratch-on-Ubuntu]]
