@@ -9,5 +9,6 @@ More informations on [http://www.digital-scratch.org](http://www.digital-scratch
 Help
 --------------
 ### Ubuntu
+* [[Install Digital-Scratch packages on Ubuntu|Install-DigitalScratch-packages-on-Ubuntu]]
 * [[Build Digital-Scratch on Ubuntu|Build-DigitalScratch-on-Ubuntu]]
 * [[Install and run Digital-Scratch on Ubuntu|Install-and-run-DigitalScratch-on-Ubuntu]]
