@@ -1,0 +1,28 @@
+### Dev environment (could use other tools).
+1. Install Git client, GitHub for Windows: http://windows.github.com/
+2. Install Windows SDK 7.1: http://www.microsoft.com/en-us/download/details.aspx?id=8279
+3. Install Qt libraries for Windows (VS 2010): http://qt-project.org/downloads
+4. Install Qt Creator for Windows: http://qt-project.org/downloads
+
+### Get source from Git
+1. Start Git Shell
+2. In <BUILDDIR> directory get branch master: `git clone https://github.com/jrosener/digitalscratch.git -b master`
+
+### Prepare project in Qt Creator
+1. Start Qt Creator
+2. Load project `libdigitalscratch` cloned from git (in `<BUILDDIR>\digitalscratch\libdigitalscratch`).
+3. Create a _build kit_ with Windows SDK 7.1 as compiler and the newly installed Qt version.
+4. Click on _Configure project_, in _Project>>Build_ section uncheck _Shadow build_ for debug and release.
+5. Load project `digitalscratch` cloned from git (in `<BUILDDIR>\digitalscratch\digitalscratch`).
+6. Click on _Configure project_, in _Project>>Build_ section uncheck _Shadow build_ for debug and release.
+
+### Build in Qt Creator
+1. _Run qmake_ and _Build_ on `libdigitalscratch` project.
+2. _Run qmake_, _Build_ and _Run_ on `digitalscratch` project.
+
+### Remarks
+All library dependencies are pre compiled for Windows 32 bits. You could find them in `<BUILDDIR>\digitalscratch\win-external`.  
+There automatically copied to the directory containing `digitalscratch.exe`.
+
+### Next step
+After building you should now setup the Jack environment and then launch DigitalScratch. This is described here: [[Run Digital-Scratch on Windows|Run-DigitalScratch-on-Windows]].

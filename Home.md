@@ -15,3 +15,4 @@ Help
 
 ### Windows
 * [[Build Digital-Scratch on Windows|Build-DigitalScratch-on-Windows]]
+* [[Run Digital-Scratch on Windows|Run-DigitalScratch-on-Windows]]
