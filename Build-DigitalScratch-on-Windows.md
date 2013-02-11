@@ -6,7 +6,7 @@
 
 ### Get source from Git
 1. Start Git Shell
-2. In <BUILDDIR> directory get branch master: `git clone https://github.com/jrosener/digitalscratch.git -b master`
+2. In a `<BUILDDIR>` directory get the branch `master`: `git clone https://github.com/jrosener/digitalscratch.git -b master`
 
 ### Prepare project in Qt Creator
 1. Start Qt Creator
@@ -22,7 +22,7 @@
 
 ### Remarks
 All library dependencies are pre compiled for Windows 32 bits. You could find them in `<BUILDDIR>\digitalscratch\win-external`.  
-There automatically copied to the directory containing `digitalscratch.exe`.
+Dll files are automatically copied to the directory containing `digitalscratch.exe`.
 
 ### Next step
-After building you should now setup the Jack environment and then launch DigitalScratch. This is described here: [[Run Digital-Scratch on Windows|Run-DigitalScratch-on-Windows]].
+After building you should now setup the Jack environment and then launch DigitalScratch. This is described here: [[Run DigitalScratch on Windows|Run-DigitalScratch-on-Windows]].
