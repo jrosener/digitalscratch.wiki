@@ -12,3 +12,6 @@ Help
 * [[Install Digital-Scratch packages on Ubuntu|Install-DigitalScratch-packages-on-Ubuntu]]
 * [[Build Digital-Scratch on Ubuntu|Build-DigitalScratch-on-Ubuntu]]
 * [[Run Digital-Scratch on Ubuntu|Run-DigitalScratch-on-Ubuntu]]
+
+### Windows
+* [[Build Digital-Scratch on Windows|Build-DigitalScratch-on-Windows]]
