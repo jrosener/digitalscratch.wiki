@@ -22,13 +22,13 @@ Install Jack:
 Basically that's what Jack Control should look:  
 ![Jack](images/screenshot-jack_windows.png)
 
-Checkout server options:
+Checkout server options:  
 ![Jack settings](images/screenshot-jack_config_windows.png)
 
 ### Start DigitalScratch
-![DigitalScratch](images/screenshot-main-small.png)
+![DigitalScratch](images/screenshot-main-small_windows.png)
 
 Look at the _Connect_ section of _Jack Control_, it should have connected DigitalScratch to your sound card, feel free to change it by inserting a sound effect application for example.  
-![Jack connections](images/screenshot-jack_connect.png)
+![Jack connections](images/screenshot-jack_connect_windows.png)
 
 You are ready to mix: load a track on a _Deck_ section and start your timecoded vinyl.
