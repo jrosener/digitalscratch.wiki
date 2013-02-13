@@ -18,11 +18,20 @@
 
 ### Build in Qt Creator
 1. _Run qmake_ and _Build_ on `libdigitalscratch` project.
-2. _Run qmake_, _Build_ and _Run_ on `digitalscratch` project.
+2. _Run qmake_ and _Build_ on `digitalscratch` project.
 
 ### Remarks
 All library dependencies are pre compiled for Windows 32 bits. You could find them in `<BUILDDIR>\digitalscratch\win-external`.  
 Dll files are automatically copied to the directory containing `digitalscratch.exe`.
+
+### Create the installation package (MSI)
+1. Install Wix toolset: http://wixtoolset.org/
+2. Open `cmd` in `<BUILDIR>\windows`: `generate_digital_scratch_msi.bat <version_3_digits> <output_msi_file>`
+
+The script will:
+ * change version
+ * compile both `libdigitalscratch` and `digitalscratch`
+ * package everything in an MSI installer file
 
 ### Next step
 After building you should now setup the Jack environment and then launch DigitalScratch. This is described here: [[Run DigitalScratch on Windows|Run-DigitalScratch-on-Windows]].
