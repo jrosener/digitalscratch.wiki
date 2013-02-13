@@ -1,7 +1,7 @@
 ### Install DigitalScratch
 There are 2 possibilities to install DigitalScratch on Windows: build yourself or install pre-build packages.
 * [[Build Digital-Scratch on Windows|Build-DigitalScratch-on-Windows]]
-* [[Install Digital-Scratch on Windows|Install-DigitalScratch-on-Windows]] (Coming soon).
+* Install pre-build package for Windows.
 
 ### Setup the DJ environment.
 First you have to plug properly the turntables, the sound card and the computer: [[Setup DJ environment|Setup-DJ-environment]].
