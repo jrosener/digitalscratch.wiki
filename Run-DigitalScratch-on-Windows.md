@@ -4,9 +4,7 @@ There are 2 possibilities to install DigitalScratch on Windows: build yourself o
 * [[Install Digital-Scratch on Windows|Install-DigitalScratch-on-Windows]] Coming soon.
 
 ### Setup the DJ environment.
-* Plug turntable outputs to sound card inputs.
-* Plug sound card outputs to mixer inputs.  
-![DJ setup](images/digitalscratch-mix_setup.png)
+First you have to plug properly turntables, the sound card and the computer: [[Setup DJ environment|Setup-DJ-environment]].
 
 ### Install ASIO sound card drivers.
 TODO
