@@ -20,7 +20,10 @@ Install Jack:
 * Start _Jack Control_ from the Windows menu.  
 
 Basically that's what Jack Control should look:  
-![Jack](images/screenshot-jack.png)
+![Jack](images/screenshot-jack_windows.png)
+
+Checkout server options:
+![Jack settings](images/screenshot-jack_config_windows.png)
 
 ### Start DigitalScratch
 ![DigitalScratch](images/screenshot-main-small.png)
