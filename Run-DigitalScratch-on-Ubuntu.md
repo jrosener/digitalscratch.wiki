@@ -4,9 +4,7 @@ There are 2 possibilities to install DigitalScratch on Ubuntu: build yourself or
 * [[Install Digital-Scratch packages on Ubuntu|Install-DigitalScratch-packages-on-Ubuntu]]
 
 ### Setup the DJ environment.
-* Plug turntable outputs to sound card inputs.
-* Plug sound card outputs to mixer inputs.  
-![DJ setup](images/digitalscratch-mix_setup.png)
+First you have to plug properly turntables, the sound card and the computer: [[Setup DJ environment|Setup-DJ-environment]].
 
 ### Install/configure Jack sound server
 Jack (which is required to use DigitalScratch) is a sound server: all sound applications are sending and getting sound from it. One of the best feature is to connect sound card inputs and outputs to applications and also applications together. When DigitalScratch starts, it connects sound card inputs and outputs with it (this is the default behavior, you can change it). More info about this project: [JACK](http://jackaudio.org/).
