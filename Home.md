@@ -22,4 +22,4 @@ Help
 
 ### FAQ
 * [[How to start only 1 deck|How-to-start-only-1-deck]]
-* [[How to change keyboard shortcuts|How-to-change-shortcuts]]
+* [[How to change keyboard shortcuts|How-to-change-keyboard-shortcuts]]
