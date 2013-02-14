@@ -36,4 +36,4 @@ Look at the _Connect_ section of QJackCtl, it should have connected DigitalScrat
 
 You are ready to mix: load a track on a _Deck_ section and start your timecoded vinyl.
 
-__Remark:__ Please not that as soon Jack was configured the first time, starting DigitalScratch will automatically starts Jack with the previous settings.
+__Remark:__ Please notice that as soon Jack was configured the first time, starting DigitalScratch will automatically starts Jack with the previous settings.
