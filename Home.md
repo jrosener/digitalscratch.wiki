@@ -19,3 +19,6 @@ Help
 
 ### DJ
 * [[Setup DJ environment|Setup-DJ-environment]]
+
+### FAQ
+* [[How to start only 1 deck|How-to-start-only-1-deck]]
