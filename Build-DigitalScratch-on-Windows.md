@@ -1,8 +1,7 @@
 ### Dev environment (could use other tools).
 1. Install Git client, GitHub for Windows: http://windows.github.com/
 2. Install Windows SDK 7.1: http://www.microsoft.com/en-us/download/details.aspx?id=8279
-3. Install Qt libraries for Windows (VS 2010): http://qt-project.org/downloads
-4. Install Qt Creator for Windows: http://qt-project.org/downloads
+3. Install Qt 5.x for Windows 32-bit (VS 2010, OpenGL), including QtCreator: http://qt-project.org/downloads
 
 ### Get source from Git
 1. Start Git Shell
