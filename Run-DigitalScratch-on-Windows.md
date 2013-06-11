@@ -14,7 +14,7 @@ Jack (which is required to use DigitalScratch) is a sound server: all sound appl
 Install Jack:
 * Get Windows binary from http://jackaudio.org/download.
 * Install it.
-* Run from `cmd`: `"C:\Program Files (x86)\Jack\jackd.exe" -R -S -d portaudio -d "ASIO::ASIO 2.0 - ESI U46"` (you could also tweak a shortcut based on _Jack PortAudio_ entry in Windows menu). The last argument is the name of your sound card. To get it: `jackd -d portaudio -l`.
+* Run from `cmd`: `"C:\Program Files (x86)\Jack\jackd.exe" -R -S -d portaudio -d "ASIO::ASIO 2.0 - ESI U46"` or `"C:\Program Files (x86)\Jack\jackd.exe" -R -S -d portaudio -d "ASIO::ASIO4ALL v2"` (if you use Asio4all). You could also tweak a shortcut based on _Jack PortAudio_ entry in Windows menu. The last argument is the name of your sound card. To get it: `jackd -d portaudio -l`.
 * Start _Jack Control_ from the Windows menu.  
 
 Basically that's what Jack Control should look:  
