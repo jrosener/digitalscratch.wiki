@@ -6,6 +6,12 @@ It also provide a nice and simple player that play digital tracks allowing you t
 
 More informations at [http://www.digital-scratch.org](http://www.digital-scratch.org).
 
+Contact/questions
+--------------
+To discuss and ask questions about Digital-Scratch, please subscribe to the mailing list digitalscratch@googlegroups.com (to do that, send an email with whatever content to digitalscratch+subscribe@googlegroups.com and confirm your subscription).
+
+Web interface and discussion archive are here: https://groups.google.com/d/forum/digitalscratch
+
 Help
 --------------
 ### Ubuntu
