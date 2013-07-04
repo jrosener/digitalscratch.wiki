@@ -12,7 +12,7 @@ To discuss and ask questions about Digital-Scratch, please subscribe to the mail
 
 Web interface and discussion archive are here: https://groups.google.com/d/forum/digitalscratch
 
-Help
+Help/documentation
 --------------
 ### Ubuntu
 * [[Install Digital-Scratch packages on Ubuntu|Install-DigitalScratch-packages-on-Ubuntu]]
