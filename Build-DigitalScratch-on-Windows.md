@@ -21,7 +21,7 @@
 
 ### Remarks
 All library dependencies are pre compiled for Windows 32 bits. You could find them in `<BUILDDIR>\digitalscratch\win-external`.  
-Dll files are automatically copied to the directory containing `digitalscratch.exe`.
+Dll files are automatically copied to the output directory containing `digitalscratch.exe`.
 
 ### Create the installation package (MSI)
 1. Install Wix toolset: http://wixtoolset.org/
