@@ -13,7 +13,7 @@ Install [QJackCtl](http://qjackctl.sourceforge.net/) (a nice tool to manage Jack
 `sudo apt-get install qjackctl`
 
 ### Install low latency Linux kernel
-In order to get maximum performance of your system youhave to install a Linux kernel with low latency capabilities:  
+In order to get maximum performance of your system you have to install a Linux kernel with low latency capabilities:  
 `sudo apt-get install linux-lowlatency`
 
 Do not forget to restart your computer and select the low latency kernel at startup.
@@ -22,7 +22,7 @@ Do not forget to restart your computer and select the low latency kernel at star
 Jack can be managed and configured with QJackCtl. So just start `qjackctl`.  
 ![Jack](images/screenshot-jack.png)
 
-Before starting the Jack server, click on _Setup_ to configure Jack and your sound card. Do not forget to check the _Realtime_ option. This is an example with a ESI-U46DJ which provides 4 inputs and 6 outputs (using the alsa driver).  
+Before starting the Jack server, click on _Setup_ to configure Jack and your sound card. Do not forget to check the _Realtime_ option. This is an example with an ESI-U46DJ which provides 4 inputs and 6 outputs (using the alsa driver).  
 ![Jack configuration](images/screenshot-jack_config.png)
 
 Then start Jack by clicking on the _Play_ button. Check that there is no errors, otherwise DigitalScratch won't work properly.
@@ -31,7 +31,7 @@ Then start Jack by clicking on the _Play_ button. Check that there is no errors,
 Just run `digitalscratch`.  
 ![DigitalScratch](images/screenshot-main-small.png)
 
-Look at the _Connect_ section of QJackCtl, it should have connected DigitalScratch to your sound card, feel free to change it by putting sound effect application for example.  
+Look at the _Connect_ section of QJackCtl, it should have connected DigitalScratch to your sound card, feel free to change it by inserting a sound effect application for example.  
 ![Jack connections](images/screenshot-jack_connect.png)
 
 You are ready to mix: load a track on a _Deck_ section and start your timecoded vinyl.
