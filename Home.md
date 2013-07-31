@@ -6,27 +6,48 @@ It also provide a nice and simple player that play digital tracks allowing you t
 
 More informations at [http://www.digital-scratch.org](http://www.digital-scratch.org).
 
+Help/documentation
+--------------
+
+<table>
+    <tr>
+        <td><strong>Ubuntu</strong></td>
+        <td><strong>Windows</strong></td>
+        <td><strong>DJ</strong></td>
+        <td><strong>FAQ</strong></td>
+    </tr>
+    <tr>
+        <td>
+         <ul>
+          <li>[[Install|Install-DigitalScratch-packages-on-Ubuntu]]</li>
+          <li>[[Build|Build-DigitalScratch-on-Ubuntu]]</li>
+          <li>[[Run|Run-DigitalScratch-on-Ubuntu]]</li>
+         </ul>
+        </td>
+        <td>
+         <ul>
+          <li>[[Build|Build-DigitalScratch-on-Windows]]</li>
+          <li>[[Run|Run-DigitalScratch-on-Windows]]</li>
+         </ul>
+        </td>
+        <td>
+         <ul>
+          <li>[[Setup a DJ environment|Setup-DJ-environment]]</li>
+          <li>[[Mix with music key|Mix-with-music-key]]</li>
+         </ul>
+        </td>
+        <td>
+         <ul>
+          <li>[[How to start only 1 deck|How-to-start-only-1-deck]]</li>
+          <li>[[Mix with music key|Mix-with-music-key]]</li>
+         </ul>
+        </td>
+    </tr>
+</table>
+
+
 Contact/questions
 --------------
 To discuss and ask questions about Digital-Scratch, please subscribe to the mailing list digitalscratch@googlegroups.com (to do that, send an email with whatever content to digitalscratch+subscribe@googlegroups.com and confirm your subscription).
 
 Web interface and discussion archive are here: https://groups.google.com/d/forum/digitalscratch
-
-Help/documentation
---------------
-### Ubuntu
-* [[Install Digital-Scratch packages on Ubuntu|Install-DigitalScratch-packages-on-Ubuntu]]
-* [[Build Digital-Scratch on Ubuntu|Build-DigitalScratch-on-Ubuntu]]
-* [[Run Digital-Scratch on Ubuntu|Run-DigitalScratch-on-Ubuntu]]
-
-### Windows
-* [[Build Digital-Scratch on Windows|Build-DigitalScratch-on-Windows]]
-* [[Run Digital-Scratch on Windows|Run-DigitalScratch-on-Windows]]
-
-### DJ
-* [[Setup a DJ environment|Setup-DJ-environment]]
-* [[Mix with music key|Mix-with-music-key]]
-
-### FAQ
-* [[How to start only 1 deck|How-to-start-only-1-deck]]
-* [[How to change keyboard shortcuts|How-to-change-keyboard-shortcuts]]
