@@ -1,4 +1,4 @@
-### Mix using music key
+### The harmonic mixing
 A music key is something well known by musicians: it is the main tone of a music track. It is used by DJs which follows the [harmonic mixing](http://en.wikipedia.org/wiki/Harmonic_mixing) techniques.
 
 Basically if you want that the next track you will play is harmonically compatible with the current one, then you have to select a track with a compatible key. The [Circle of fifths](http://en.wikipedia.org/wiki/Circle_of_fifths) shows how to determine which key is compatible with the current one (using tone notation). Compatible keys are:
