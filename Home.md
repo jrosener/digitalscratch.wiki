@@ -11,10 +11,10 @@ Help/documentation
 
 <table>
     <tr>
-        <td><strong>Ubuntu</strong></td>
-        <td><strong>Windows</strong></td>
-        <td><strong>DJ</strong></td>
-        <td><strong>FAQ</strong></td>
+        <td><strong><img src="images/icon-linux.png"/> Ubuntu</strong></td>
+        <td><strong><img src="images/icon-windows.png"/> Windows</strong></td>
+        <td><strong><img src="images/icon-music.png"/> DJ</strong></td>
+        <td><strong><img src="images/icon-help.png"/> FAQ</strong></td>
     </tr>
     <tr>
         <td>
