@@ -24,7 +24,8 @@ Help/documentation
 * [[Run Digital-Scratch on Windows|Run-DigitalScratch-on-Windows]]
 
 ### DJ
-* [[Setup DJ environment|Setup-DJ-environment]]
+* [[Setup a DJ environment|Setup-DJ-environment]]
+* [[Mix with music key|Mix-with-music-key]]
 
 ### FAQ
 * [[How to start only 1 deck|How-to-start-only-1-deck]]
