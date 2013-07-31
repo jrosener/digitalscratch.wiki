@@ -13,11 +13,11 @@ Using this wheel, most compatible keys are one hour less (-1) or more (+1) or mi
 
 ### Music key in Digital-Scratch
 
-First of all you have to analyse your audio collection to calculate music keys for all tracks. For that, configure the base path of your music collection and then click on the _Analyse_ button. It could take from one to several seconds per track, so be patient. You should see the music key of a track in the file browser.
+First of all you have to analyse your audio collection to calculate music keys for all tracks. For that, configure the base path of your music collection and then click on the _Analyse_ button ![DigitalScratch](images/dark-file_browser_update.png). It could take from one to several seconds per track, so be patient. You should see the music key of a track in the file browser.
 
 ![DigitalScratch](images/screenshot-main-small.png)
 
-Then load a track on a deck. To know which other tracks are compatible, click on the _Key_ button of this deck. Compatible tracks are highlighted:
+Then load a track on a deck. To know which other tracks are compatible, click on the _Key_ button ![DigitalScratch](images/dark-show_next_key.png) of this deck. Compatible tracks are highlighted:
 * in green: if the key is one tone more (+1) or less (-1)
 * in orange: if the key is from major (B) to minor (A) or the opposite
 
