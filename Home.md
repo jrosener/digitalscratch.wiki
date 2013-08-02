@@ -40,7 +40,7 @@ Help/documentation
         <td>
          <ul>
           <li>[[How to start only 1 deck|How-to-start-only-1-deck]]</li>
-          <li>[[Mix with music key|Mix-with-music-key]]</li>
+          <li>[[How to change keyboard shortcuts|How-to-change-keyboard-shortcuts]]</li>
          </ul>
         </td>
     </tr>
