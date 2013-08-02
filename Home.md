@@ -26,6 +26,7 @@ Help/documentation
         </td>
         <td>
          <ul>
+          <li>[[Install|Install-DigitalScratch-on-Windows]]</li>
           <li>[[Build|Build-DigitalScratch-on-Windows]]</li>
           <li>[[Run|Run-DigitalScratch-on-Windows]]</li>
          </ul>
