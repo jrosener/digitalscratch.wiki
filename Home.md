@@ -1,7 +1,7 @@
 Digital-Scratch
 --------------
 
-[Digital-Scratch](http://www.digital-scratch.org/ "Digital-scratch") is a free software that analyze motions (rotation speed and direction) of a vinyl disc played by a turntable.  
+[Digital-Scratch](http://www.digital-scratch.org/ "Digital-scratch") is a free software that analyse motions (rotation speed and direction) of a vinyl disc played by a turntable.  
 It also provide a nice and simple player that play digital tracks allowing you to mix as you would do it with regular records.
 
 More informations at [http://www.digital-scratch.org](http://www.digital-scratch.org).
@@ -52,3 +52,7 @@ Contact/questions
 To discuss and ask questions about Digital-Scratch, please subscribe to the mailing list digitalscratch@googlegroups.com (to do that, send an email with whatever content to digitalscratch+subscribe@googlegroups.com and confirm your subscription).
 
 Web interface and discussion archive are here: https://groups.google.com/d/forum/digitalscratch
+
+Bugs
+--------------
+If you find a bug or would like a nice feature, please discuss about it on the mailing first. Then add an entry on the [issue management board](../issues).
