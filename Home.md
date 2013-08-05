@@ -1,8 +1,9 @@
-Digital-Scratch
+Digital-Scratch, a vinyl turntable emulation software for DJ
 --------------
 
-[Digital-Scratch](http://www.digital-scratch.org/ "Digital-scratch") is a free software that analyse motions (rotation speed and direction) of a vinyl disc played by a turntable.  
-It also provide a nice and simple player that play digital tracks allowing you to mix as you would do it with regular records.
+[Digital-Scratch](http://www.digital-scratch.org/ "Digital-scratch") is a free software for DJs. It analyzes motions (rotation speed and direction) of a vinyl disc played by a turntable. It also provide a nice and simple player that plays digital tracks allowing you to mix as you would do it with regular records.
+
+__In other words__: with Digital-Scratch you can mix your digital file collection with regular vinyl turntables.
 
 More informations at [http://www.digital-scratch.org](http://www.digital-scratch.org).
 
