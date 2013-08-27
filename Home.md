@@ -12,10 +12,10 @@ Help/documentation
 
 <table>
     <tr>
-        <td><strong><img src="Wiki/images/icon-linux.png"/> Ubuntu</strong></td>
-        <td><strong><img src="Wiki/images/icon-windows.png"/> Windows</strong></td>
-        <td><strong><img src="Wiki/images/icon-music.png"/> DJ</strong></td>
-        <td><strong><img src="Wiki/images/icon-help.png"/> FAQ</strong></td>
+        <td><strong><img src="wiki/images/icon-linux.png"/> Ubuntu</strong></td>
+        <td><strong><img src="wiki/images/icon-windows.png"/> Windows</strong></td>
+        <td><strong><img src="wiki/images/icon-music.png"/> DJ</strong></td>
+        <td><strong><img src="wiki/images/icon-help.png"/> FAQ</strong></td>
     </tr>
     <tr>
         <td>
