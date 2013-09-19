@@ -42,6 +42,7 @@ Help/documentation
          <ul>
           <li>[[How to start only 1 deck|How-to-start-only-1-deck]]</li>
           <li>[[How to change keyboard shortcuts|How-to-change-keyboard-shortcuts]]</li>
+          <li>[[How to play a regular vinyl with Digital-Scratch|How-to-play-a-regular-vinyl-with-Digital-Scratch]]</li>
          </ul>
         </td>
     </tr>
