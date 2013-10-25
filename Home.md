@@ -12,7 +12,7 @@ Help/documentation
 
 <table>
     <tr>
-        <td><strong><img src="wiki/images/icon-linux.png"/> Ubuntu</strong></td>
+        <td><strong><img src="wiki/images/icon-linux.png"/> Linux</strong></td>
         <td><strong><img src="wiki/images/icon-windows.png"/> Windows</strong></td>
         <td><strong><img src="wiki/images/icon-music.png"/> DJ</strong></td>
         <td><strong><img src="wiki/images/icon-help.png"/> FAQ</strong></td>
@@ -20,9 +20,17 @@ Help/documentation
     <tr>
         <td>
          <ul>
+          <li>[[Run|Run-DigitalScratch-on-Ubuntu]]</li>
+         </ul>
+         <strong>Ubuntu</strong>
+         <ul>
           <li>[[Install|Install-DigitalScratch-packages-on-Ubuntu]]</li>
           <li>[[Build|Build-DigitalScratch-on-Ubuntu]]</li>
-          <li>[[Run|Run-DigitalScratch-on-Ubuntu]]</li>
+         </ul>
+         <strong>Debian</strong>
+         <ul>
+          <li>[[Install|Install-DigitalScratch-packages-on-Debian]]</li>
+          <li>[[Build|Build-DigitalScratch-on-Debian]]</li>
          </ul>
         </td>
         <td>
