@@ -20,7 +20,7 @@ Help/documentation
     <tr>
         <td>
          <ul>
-          <li>[[Run|Run-DigitalScratch-on-Ubuntu]]</li>
+          <li>[[Run|Run-DigitalScratch-on-Linux]]</li>
          </ul>
          <strong>Ubuntu</strong>
          <ul>
