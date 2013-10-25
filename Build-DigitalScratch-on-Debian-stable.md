@@ -1,6 +1,6 @@
 ### Source code
 Get source code:
-* `git clone https://github.com/jrosener/digitalscratch.git master`
+* `git clone https://github.com/jrosener/digitalscratch.git`
 
 ### libdigitalscratch
 1. Install required packages (Debian stable):
