@@ -1,19 +1,22 @@
 ### Install DigitalScratch
-There are 2 possibilities to install DigitalScratch on Ubuntu: build yourself or install pre-build packages.
+There are 2 possibilities to install DigitalScratch on Linux: build yourself or install pre-build packages.
+For example, for Ubuntu or Debian stable:
 * [[Build Digital-Scratch on Ubuntu|Build-DigitalScratch-on-Ubuntu]]
 * [[Install Digital-Scratch packages on Ubuntu|Install-DigitalScratch-packages-on-Ubuntu]]
+* [[Build Digital-Scratch on Debian|Build-DigitalScratch-on-Debian]]
+* [[Install Digital-Scratch packages on Debian|Install-DigitalScratch-packages-on-Debian]]
 
 ### Setup the DJ environment.
-First you have to plug properly turntables, the sound card and the computer: [[Setup DJ environment|Setup-DJ-environment]].
+First you have to plug properly your turntables, the sound card and the computer: [[Setup DJ environment|Setup-DJ-environment]].
 
 ### Install/configure Jack sound server
 Jack (which is required to use DigitalScratch) is a sound server: all sound applications are sending and getting sound from it. One of the best feature is to connect sound card inputs and outputs to applications and also applications together. When DigitalScratch starts, it connects sound card inputs and outputs with it (this is the default behavior, you can change it). More info about this project: [JACK](http://jackaudio.org/).
 
-Install [QJackCtl](http://qjackctl.sourceforge.net/) (a nice tool to manage Jack connections) which will also install the Jack environment:  
+Install [QJackCtl](http://qjackctl.sourceforge.net/) (a nice tool to manage Jack connections) which will also install the Jack environment. For example, for Ubuntu or Debian:  
 `sudo apt-get install qjackctl`
 
 ### Install low latency Linux kernel
-In order to get maximum performance of your system you have to install a Linux kernel with low latency capabilities:  
+In order to get maximum performance of your system you have to install a Linux kernel with low latency capabilities. For example, for Ubuntu or Debian:   
 `sudo apt-get install linux-lowlatency`
 
 Do not forget to restart your computer and select the low latency kernel at startup.
