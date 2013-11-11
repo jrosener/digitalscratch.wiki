@@ -13,6 +13,7 @@ Get source code:
 
 ### digitalscratch
 1. Install required packages (Debian stable):
+ * `wget -qO - http://www.digital-scratch.org/debian/julien.rosener@digital-scratch.org.gpg.key | sudo apt-key add -`
  * `sudo add-apt-repository "deb http://www.digital-scratch.org/debian/ stable main"`
  * `sudo apt-get update`
  * `sudo apt-get install libmpg123-dev libjack-jackd2-dev libsamplerate0-dev libflac-dev libkeyfinder-dev`
