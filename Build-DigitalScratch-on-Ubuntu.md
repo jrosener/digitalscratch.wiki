@@ -11,7 +11,7 @@
 1. Install required packages (Ubuntu 13.04):
  * `sudo apt-add-repository ppa:julien-rosener/digitalscratch`
  * `sudo apt-get update`
- * `sudo apt-get install libmpg123-dev libjack-jackd2-dev libsamplerate0-dev libflac-dev libdigitalscratch-dev libkeyfinder-dev`
+ * `sudo apt-get install libmpg123-dev libjack-jackd2-dev libsamplerate0-dev libflac-dev libkeyfinder-dev`
 2. Build and install:
  * `cd digitalscratch`
  * `qmake`
