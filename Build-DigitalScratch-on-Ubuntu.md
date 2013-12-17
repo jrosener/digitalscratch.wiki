@@ -1,3 +1,8 @@
+### Source code
+Get source code:
+* `git clone https://github.com/jrosener/digitalscratch.git`
+* `cd digitalscratch`
+
 ### libdigitalscratch
 1. Install required packages (Ubuntu 13.04):
  * `sudo apt-get install build-essential qt5-default`
