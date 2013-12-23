@@ -66,4 +66,4 @@ Web interface and discussion archive are here: https://groups.google.com/d/forum
 
 Bugs
 --------------
-If you find a bug or would like a nice feature, please discuss about it on the mailing first. Then add an entry on the [issue management board](../issues).
+If you find a bug or would like a nice feature, please discuss about it on the mailing first. Then add an entry on the [issue management board](issues).
