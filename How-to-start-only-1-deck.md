@@ -1,3 +1,3 @@
-The DigitalScratch binary (`/usr/bin/digitalscratch` or `digitalscratch.exe`) can take an argument. If you start DigitalScratch with `digitalscratch 1` it will only show you one deck.  
+The first time you start Digital-Scratch it shows 2 decks: so the sound card has to provide 2 stereo inputs to handle this case. So if you do not have 2 stereo inputs then it will fail when starting the motion detection.
 
-On Windows you could tweak the shortcut which starts DigitalScratch by adding `1` to the _target_ section.
+If you do not want to handle 2 stereo inputs, you can tell Digital-Scratch to only use one deck. You can change this in the Settings dialog ("Player" section). Then restart Digital-Scratch.
