@@ -16,7 +16,7 @@ Get source code:
  * `wget -qO - http://www.digital-scratch.org/debian/julien.rosener@digital-scratch.org.gpg.key | sudo apt-key add -`
  * `sudo add-apt-repository "deb http://www.digital-scratch.org/debian/ stable main"`
  * `sudo apt-get update`
- * `sudo apt-get install libmpg123-dev libjack-jackd2-dev libsamplerate0-dev libflac-dev libkeyfinder-dev`
+ * `sudo apt-get install libjack-jackd2-dev libsamplerate0-dev libkeyfinder-dev libavformat-dev libavcodec-dev libavutil-dev`
 2. Build and install:
  * `cd digitalscratch`
  * `qmake`
