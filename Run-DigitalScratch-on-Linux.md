@@ -31,7 +31,7 @@ Before starting the Jack server, click on _Setup_ to configure Jack and your sou
 Then start Jack by clicking on the _Play_ button. Check that there is no errors, otherwise DigitalScratch won't work properly.
 
 ### Start DigitalScratch
-Just run `digitalscratch`.  
+Just run `digitalscratch` anc click on the `Start` button to run the motion detection.  
 ![DigitalScratch](images/screenshot-main-small.png)
 
 Look at the _Connect_ section of QJackCtl, it should have connected DigitalScratch to your sound card, feel free to change it by inserting a sound effect application for example.  
