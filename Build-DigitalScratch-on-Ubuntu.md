@@ -16,7 +16,7 @@ Get source code:
 1. Install required packages (Ubuntu 13.10):
  * `sudo apt-add-repository ppa:julien-rosener/digitalscratch`
  * `sudo apt-get update`
- * `sudo apt-get install libmpg123-dev libjack-jackd2-dev libsamplerate0-dev libflac-dev libkeyfinder-dev`
+ * `sudo apt-get install libjack-jackd2-dev libsamplerate0-dev libkeyfinder-dev libavformat-dev libavcodec-dev libavutil-dev`
 2. Build and install:
  * `cd digitalscratch`
  * `qmake`
