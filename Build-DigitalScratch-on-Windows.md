@@ -9,7 +9,7 @@
 
 ### Prepare project in Qt Creator
 1. Start Qt Creator
-2. Load project `libdigitalscratch` cloned from git (in `<BUILDDIR>\digitalscratch\libdigitalscratch`).
+2. Load project `libdigitalscratch` cloned with git (in `<BUILDDIR>\digitalscratch\libdigitalscratch`).
 3. Create a _build kit_ with Windows SDK 7.1 as compiler and the newly installed Qt version.
 4. Click on _Configure project_, in _Project>>Build_ section uncheck _Shadow build_ for debug and release.
 5. Load project `digitalscratch` cloned from git (in `<BUILDDIR>\digitalscratch\digitalscratch`).
