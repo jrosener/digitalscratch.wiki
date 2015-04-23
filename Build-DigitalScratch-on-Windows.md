@@ -4,7 +4,7 @@
 3. Install Qt 5.x for Windows 32-bit (MSVC 2013, OpenGL), including QtCreator: http://www.qt.io/download-open-source/
 
 ### Get source from Git
-1. Start Git Shell
+1. Start Git Shell (as Git Bash for example).
 2. In a `<BUILDDIR>` directory get the branch `master`: `git clone https://github.com/jrosener/digitalscratch.git -b master`
 
 ### Prepare project in Qt Creator
