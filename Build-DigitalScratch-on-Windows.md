@@ -10,10 +10,10 @@
 ### Prepare project in Qt Creator
 1. Start Qt Creator
 2. Load project `libdigitalscratch` cloned with git (in `<BUILDDIR>\digitalscratch\libdigitalscratch`).
-3. Create a _build kit_ with Windows SDK 7.1 as compiler and the newly installed Qt version.
-4. Click on _Configure project_, in _Project>>Build_ section uncheck _Shadow build_ for debug and release.
+3. Use the build kit based on Visual Studio 2013 compiler.
+4. For both Debug and Relase build configuration, set the output directory to `<BUILDDIR>\digitalscratch\libdigitalscratch`.
 5. Load project `digitalscratch` cloned from git (in `<BUILDDIR>\digitalscratch\digitalscratch`).
-6. Click on _Configure project_, in _Project>>Build_ section uncheck _Shadow build_ for debug and release.
+6. For both Debug and Relase build configuration, set the output directory to `<BUILDDIR>\digitalscratch\digitalscratch`.
 
 ### Build in Qt Creator
 1. _Run qmake_ and _Build_ on `libdigitalscratch` project.
