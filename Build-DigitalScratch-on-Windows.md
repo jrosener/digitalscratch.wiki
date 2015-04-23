@@ -22,6 +22,7 @@
 ### Build tests in Qt Creator
 1. Add a `Test` build configuration based on Debug for the `libdigitalscratch` project. Add this additional arguments in the `Build steps` section: `CONFIG+=test`. Then _Run qmake_ and _Build_ on `libdigitalscratch` project.
 2. Same for the `digitalscratch` project but with the argument: `CONFIG+=test-no_device_test`
+
 ### Remarks
 All library dependencies are pre compiled for Windows 32 bits. You could find them in `<BUILDDIR>\digitalscratch\win-external`.  
 Dll files are automatically copied to the output directory containing `digitalscratch.exe`.
