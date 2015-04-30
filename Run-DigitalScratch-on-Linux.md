@@ -1,6 +1,6 @@
 ### Install DigitalScratch
 There are 2 possibilities to install DigitalScratch on Linux: build yourself or install pre-build packages.
-For example, for Ubuntu or Debian stable:
+There are specific instuctions for Ubuntu and Debian stable:
 * [[Build Digital-Scratch on Ubuntu|Build-DigitalScratch-on-Ubuntu]]
 * [[Install Digital-Scratch packages on Ubuntu|Install-DigitalScratch-packages-on-Ubuntu]]
 * [[Build Digital-Scratch on Debian|Build-DigitalScratch-on-Debian]]
