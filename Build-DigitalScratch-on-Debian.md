@@ -4,7 +4,7 @@ Get source code:
 
 ### libdigitalscratch
 1. Install required packages (Debian stable):
- * `sudo apt-get install build-essential qt-sdk`
+ * `sudo apt-get install build-essential qt5-default`
 2. Build and install:  
  * `cd libdigitalscratch`
  * `qmake`
