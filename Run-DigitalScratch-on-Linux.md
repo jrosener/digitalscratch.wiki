@@ -31,12 +31,12 @@ Before starting the Jack server, click on _Setup_ to configure Jack and your sou
 Then start Jack by clicking on the _Play_ button. Check that there is no errors, otherwise DigitalScratch won't work properly.
 
 ### Start DigitalScratch
-Just run `digitalscratch` anc click on the `Start` button to run the motion detection.  
+Just run `digitalscratch`, load a track on a _Deck_ section and start your timecoded vinyl.
 ![DigitalScratch](images/screenshot-main-small.png)
 
 Look at the _Connect_ section of QJackCtl, it should have connected DigitalScratch to your sound card, feel free to change it by inserting a sound effect application for example.  
 ![Jack connections](images/screenshot-jack_connect.png)
 
-You are ready to mix: load a track on a _Deck_ section and start your timecoded vinyl.
+Enjoy, you are ready to mix!
 
-__Remark:__ Please notice that as soon Jack was configured the first time, starting DigitalScratch will automatically starts Jack with the previous settings.
+__Remark:__ Please notice that as soon Jack was configured the first time, DigitalScratch will automatically starts Jack with the previous settings.
