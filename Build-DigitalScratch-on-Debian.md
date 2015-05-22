@@ -16,7 +16,7 @@ Get source code:
  * `wget -qO - http://www.digital-scratch.org/debian/julien.rosener@digital-scratch.org.gpg.key | sudo apt-key add -`
  * `sudo add-apt-repository "deb http://www.digital-scratch.org/debian/ stable main"`
  * `sudo apt-get update`
- * `sudo apt-get install libjack-jackd2-dev libsamplerate0-dev libkeyfinder-dev libavformat-dev libavcodec-dev libavutil-dev`
+ * `sudo apt-get install build-essential qt5-default libjack-jackd2-dev libsamplerate0-dev libkeyfinder-dev libavformat-dev libavcodec-dev libavutil-dev qtmultimedia5-dev libasound2-dev`
 2. Build and install:
  * `cd digitalscratch`
  * `qmake`
