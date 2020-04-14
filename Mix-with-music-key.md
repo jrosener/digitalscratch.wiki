@@ -13,7 +13,7 @@ Using this wheel, most compatible keys are one hour less (-1) or more (+1) or mi
 
 ### Music key in Digital-Scratch
 
-First of all you have to analyse your audio collection to calculate music keys for all tracks. For that, configure the base path of your music collection and then click on the _Scan keys_ button. It could take from one to several seconds per track, so be patient. You should see the music key of a track in the file browser.
+First of all you have to analyse your audio collection to calculate music keys for all tracks. For that, configure the base path of your music collection and then click on the _Scan keys_ button ![DigitalScratch](images/screenshot-scan_key_button.png). It could take from one to several seconds per track, so be patient. You should see the music key of a track in the file browser.
 
 ![DigitalScratch](images/screenshot-main-small.png)
 
