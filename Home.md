@@ -52,6 +52,7 @@ Help/documentation
           <li>[[How to change keyboard shortcuts|How-to-change-keyboard-shortcuts]]</li>
           <li>[[How to play a regular vinyl with Digital-Scratch|How-to-play-a-regular-vinyl-with-Digital-Scratch]]</li>
           <li>[[How to fix tracks always playing backward|How-to-fix-tracks-always-playing-backward]]</li>
+          <li>[[How to backup or restore application data|How-to-backup-or-restore-application-data]]</li>
          </ul>
         </td>
     </tr>
