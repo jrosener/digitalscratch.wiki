@@ -14,4 +14,4 @@ Play the timecoded disc and switch to line input and Digital-Scratch is working 
 This solution is simple: redirect the sound comming out turntables (going to phono input of the sound card) to the output of the sound card. So the recorded sound is not analyzed by DigitalScratch as it would be done with the timecoded vinyl.
 To activate this mode, click on the __THRU__ button of the deck on which you would use a regular vinyl disc.
 
-TODO: add a screenshot.
+![THRU button](images/screenshot-thru_button.png)
