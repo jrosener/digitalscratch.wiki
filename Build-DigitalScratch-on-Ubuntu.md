@@ -5,7 +5,7 @@ Get source code:
 
 ### libdigitalscratch
 1. Install required packages (Ubuntu 20.04):
- * `sudo apt-get install build-essential qt-default`
+ * `sudo apt-get install build-essential qt5-default`
 2. Build and install:  
  * `cd libdigitalscratch`
  * `qmake`
